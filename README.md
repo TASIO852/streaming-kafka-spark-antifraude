@@ -9,10 +9,38 @@
 | **Tipo** | Material de curso |
 | **Tecnologias** | Scala, Spark 2.2, Kafka, Cassandra, Maven, Airflow |
 | **Período** | 01/2023 a 10/2023 |
-| **Como rodar** | `mvn package` e os scripts de `manual/` (projeto de 2018, nunca compilado nesta cópia). |
+| **Como rodar** | `mvn package` e os scripts de `scripts/spark-jobs/` (projeto de 2018, nunca compilado nesta cópia). |
 | **Créditos** | Baseado em curso da DataMantra. |
 | **Decisão (revisão 2026)** | Reescrever como *Antifraude em tempo real* (fase 7). |
 <!-- ficha-fase0:fim -->
+
+<!-- estrutura:inicio -->
+## Estrutura
+
+```text
+Deteccao-de-fraude/
+├── pom.xml                 # build Maven (Scala 2.11, Spark 2.2)
+├── src/main/
+│   ├── scala/              # jobs: treino do modelo, importação para o Cassandra e detecção em tempo real
+│   └── resources/          # configurações (spark, cassandra) e dados de exemplo
+├── scripts/
+│   ├── deploy/             # deployInLocal.sh e deployToAWS.sh
+│   └── spark-jobs/         # spark-submit de cada job (treino, importação, DStream e Structured Streaming)
+├── dags/
+│   └── frauddetection.py   # DAG do Airflow que encadeia os jobs
+├── doc/
+└── README.md
+```
+
+## Como rodar
+
+```bash
+mvn package
+sh scripts/spark-jobs/sparkFraudDetectionTraining.sh
+```
+
+Projeto de curso de 2018: as versões de Spark e Scala precisam de um ambiente da época.
+<!-- estrutura:fim -->
 
 ---
 
