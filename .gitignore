@@ -1,9 +1,3 @@
-/.idea
-/target
-/build-files
-/spark-warehouse
-FraudDetection.iml
-.vscode
 # >>> Fase 0 - padrão de segurança (README seção 6) >>>
 # Segredos e credenciais
 .env
