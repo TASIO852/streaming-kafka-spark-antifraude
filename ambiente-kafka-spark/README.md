@@ -68,8 +68,8 @@ Utilize o poder do streaming entre Kafka e Spark através de containers Docker. 
 1. **Configuração Inicial**
 
    ```bash
-   git clone https://github.com/TASIO852/Dados-em-streaming.git
-   cd kafka-spark-streaming-docker/
+   git clone https://github.com/TASIO852/streaming-kafka-spark-antifraude.git
+   cd streaming-kafka-spark-antifraude/ambiente-kafka-spark/
    ```
 
 2. **Execute os Containers**
