@@ -1,5 +1,21 @@
 # Detecção de Fraude em Cartão de Crédito em Tempo Real
 
+<!-- ficha-fase0:inicio -->
+## Ficha do projeto
+
+| | |
+| --- | --- |
+| **O que é** | Detecção de fraude em cartão de crédito em tempo real com Spark, Kafka e Cassandra. |
+| **Tipo** | Material de curso |
+| **Tecnologias** | Scala, Spark 2.2, Kafka, Cassandra, Maven, Airflow |
+| **Período** | 01/2023 a 10/2023 |
+| **Como rodar** | `mvn package` e os scripts de `manual/` (projeto de 2018, nunca compilado nesta cópia). |
+| **Créditos** | Baseado em curso da DataMantra. |
+| **Decisão (revisão 2026)** | Reescrever como *Antifraude em tempo real* (fase 7). |
+<!-- ficha-fase0:fim -->
+
+---
+
 ## Descrição
 
 Este projeto visa identificar transações fraudulentas em cartões de crédito em tempo real, aprendendo e analisando os hábitos de gastos anteriores dos titulares de cartões. Ao detectar desvios desses hábitos, a plataforma sinaliza possíveis atividades fraudulentas, permitindo uma intervenção rápida e eficaz.
